@@ -70,7 +70,7 @@ export const NavBar = () => {
             {theme === "light" ? <Moon size={18} /> : <Sun size={18} />}
           </button>
           <Link
-            href="https://github.com/Bouchali-Aymen"
+            href="https://github.com/AymenBouchali"
             target="_blank"
             rel="noopener noreferrer"
             className="text-theme-text-secondary transition-colors hover:text-theme-accent"
