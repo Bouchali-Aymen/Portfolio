@@ -17,7 +17,7 @@ const Footer = () => {
         </div>
         <div className="flex items-center gap-4">
           <a
-            href="https://github.com/Bouchali-Aymen"
+            href="https://github.com/AymenBouchali"
             rel="noopener noreferrer"
             target="_blank"
             className="text-theme-text-muted transition-colors hover:text-theme-accent"
